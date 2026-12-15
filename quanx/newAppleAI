@@ -1,0 +1,25 @@
+# NAME: AppleAI
+# AUTHOR: RocM301 (original rules)
+# FORMAT: Quantumult X
+# HOST: 17
+# HOST-SUFFIX: 1
+# TOTAL: 18
+
+HOST,guzzoni.apple.com,AppleAI
+HOST-SUFFIX,smoot.apple.com,AppleAI
+HOST,api-siri-prod.apple.com,AppleAI
+HOST,seed.siri.apple.com,AppleAI
+HOST,apple-relay.apple.com,AppleAI
+HOST,apple-relay.cloudflare.com,AppleAI
+HOST,apple-relay.fastly-edge.com,AppleAI
+HOST,cp4.cloudflare.com,AppleAI
+HOST,apple-relay.mask.apple-dns.net,AppleAI
+HOST,mask-api.icloud.com,AppleAI
+HOST,mask-api.fe2.apple-dns.net,AppleAI
+HOST,apple-relay.akamaized.net,AppleAI
+HOST,apple-carry-relay.cloudflare.com,AppleAI
+HOST,gspe1-ssl.ls.apple.com,AppleAI
+HOST,gateway.icloud.com,AppleAI
+HOST,probe.icloud.com,AppleAI
+HOST,metrics.icloud.com,AppleAI
+HOST,wps.apple.com,AppleAI
